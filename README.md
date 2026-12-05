@@ -29,4 +29,4 @@ A simple project that lets you control the GPIO pins of a microcontroller with c
 Stable / low activity
 
 ## License
-MIT — see [LICENSE](LICENSE)
+MIT - see [LICENSE](LICENSE)
