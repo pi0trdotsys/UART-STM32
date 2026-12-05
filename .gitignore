@@ -2,3 +2,29 @@ lab1/
 workspace_1.13.2/
 zad2/
 .metadata/
+
+# --- STM32CubeIDE / GCC build output (regenerated on every build) ---
+Debug/
+Release/
+**/Debug/
+**/Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.lst
+*.a
+
+# --- IDE / OS noise ---
+.metadata/
+.settings/*.prefs.bak
+*.bak
+*~
+.DS_Store
+Thumbs.db
