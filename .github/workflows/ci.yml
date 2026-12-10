@@ -16,7 +16,7 @@ concurrency:
 jobs:
   compile:
     name: Compile firmware sources (arm-none-eabi-gcc)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # pinned: ubuntu-latest (26.04) has no gcc-arm-none-eabi package
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
